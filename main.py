@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Write the three-word production outage alert entry for make.fun.
 
-The alert itself is exactly three words. The parenthetical is the quiet
-punchline: the warning existed, pinned in Slack, and nobody had looked at
-that channel since 2022 -- so the secrets expired with no one watching.
+Why this alert is funny: production did not crash, get hacked, or run out
+of disk -- the secrets simply expired, quietly, on schedule. The team had
+even done the responsible thing and pinned a reminder in Slack; the joke
+is that the reminder sat in a channel nobody had opened since 2022, so
+the one safeguard against the outage was itself abandoned long before the
+secrets were. The alert stays exactly three words because that is all a
+real outage page ever gives you -- the parenthetical carries the blame:
+the warning existed, everyone meant well, and nobody was watching.
 """
 
 import os
